@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://unidad9.com/sitemap.xml
