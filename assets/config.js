@@ -21,7 +21,7 @@ window.U9_LINKS = {
 window.U9_PAYMENT_CONFIG = {
   mercadoPago: {
     alias: "pacofontana",
-    cbu: "",
+    cbu: "0000003100058184832113",
     cvu: "0000003100058184832113",
     titular: "Paco Ramon Fontana Fernandez",
     // API pública de cotización. Campo esperado: venta.
