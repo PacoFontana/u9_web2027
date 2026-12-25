@@ -8,7 +8,7 @@ window.U9_LINKS = {
   // Se conserva como punto de partida el enlace que ya figuraba
   // para PlayStation en el proyecto entregado. Cámbialo si tienes
   // una invitación nueva para el Discord unificado.
-  discord: "https://discord.gg/vTXc8RYBDT",
+  discord: "https://discord.gg/dayz-unidad-9-playstaton-1405716664317644873",
   mapChernarus: "https://www.izurvive.com/invite/20Akl21K2gIzznHm-JPhUg",
   tiktok: "https://www.tiktok.com/@lapaconeta?_r=1&_t=ZS-97eb11w6ooW"
 };
